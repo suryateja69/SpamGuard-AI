@@ -5,6 +5,15 @@ SpamGuard AI is a machine learning-based spam message detection system developed
 
 The application analyzes email or SMS text and classifies it as either **Spam** or **Legitimate** using Natural Language Processing and machine learning.
 
+## Live Demo
+
+🌐 **Streamlit App:**  
+https://spamguard-ai-e9qmfvranmpd6fyuq9ngif.streamlit.app/
+
+## GitHub Repository
+
+🔗 https://github.com/suryateja69/SpamGuard-AI
+
 ## Project Results
 
 - Best Model: Multinomial Naive Bayes
